@@ -9,6 +9,7 @@
 
 ## Source tree
 - [Download](https://www.sourcetreeapp.com/)
+  - [First step](https://www.youtube.com/watch?v=UD7PV8auGLg)
 
 ## Visual Code 
 - [Download](https://code.visualstudio.com/)
