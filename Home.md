@@ -1,7 +1,20 @@
 # Why this wiki
 Your life is to short to not share information.       
 GitHub is a free public tool that allows developers to work together.        
-But it is not only design developer !      
+But it is not only design for developers!    
+
+Is this wiki for you ?
+- [] Do you want to share research for the good of the community?
+- [] Do you want to make back-up of your research and never lose them?
+- [] Do you want to have history/log of your work without effort?
+- [] Do you want to have access to your work from anywhere?
+- [] Do you want to your hard work to be immune to time?
+- [] Do you want to work collectively on your research but still have authority right?
+
+Then this wiki is for you.    
+Let's learn how to use those technologies...   
+
+
 
 ## Why GitHub
 - It is free
