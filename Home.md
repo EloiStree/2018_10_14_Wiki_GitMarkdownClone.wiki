@@ -1,10 +1,11 @@
-# Why this wiki
+# 1. Why this wiki
 Your life is to short to not share information.       
 GitHub is a free public tool that allows developers to work together.        
 But it is not only created for code!
 
 
-[![](https://camo.githubusercontent.com/fda18bb2a0e706de67b3cff3b0d2ab502bfaece7/687474703a2f2f696d672e796f75747562652e636f6d2f76692f6f384e506c6c7a6b4668452f6d617872657364656661756c742e6a7067)](https://youtu.be/o8NPllzkFhE?t=433)
+
+[![Linus Tarvalds](Images/LinusTorvalds.jfif)](https://youtu.be/o8NPllzkFhE?t=433)
 It is design to work in team throw different places without boring social interaction !      
 Don't trust me !? Let's hear the creator,  Linus Torvalds: https://youtu.be/o8NPllzkFhE?t=433    
 
@@ -21,7 +22,7 @@ Let's learn how to use those technologies...
 
 
 
-## Why GitHub
+## 1.1. Why GitHub
 - It is free
 - It make backup of you work
 - It give access at it from all place
@@ -33,7 +34,7 @@ Let's learn how to use those technologies...
 - ...
 The question is more why not  use it ?
 
-## Why Markdown
+## 1.2. Why Markdown
 
 During a hackathon on new technology I met a computer scientist that loves innovation but hates how it destroys information throw time. Giving an appealing website to your reader is important... But if the content is too linked to the visual, it don't allow it to survive to 5-10-20-60-200 years of technologies advancements.
 

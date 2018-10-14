@@ -16,6 +16,7 @@
 ## Visual Code 
 - [Download](https://code.visualstudio.com/)
 - [Viewers](MarkdownViewersForVisualCode)
+- [Snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
 
 ## Create web facade
 ### GitHug Page
