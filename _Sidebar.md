@@ -24,6 +24,6 @@
 - [Account](https://firebase.google.com/products/dynamic-links/)
 
 ### Have fun with Unicode
-- [Ascii Emoticons   (☞ﾟヮﾟ)☞ ](http://upli.st/l/list-of-all-ascii-emoticons]
-- [1 Line Art  ¯\_(ツ)_/¯ ](https://1lineart.kulaone.com/#/)
+- [Ascii Emoticons   (☞ﾟヮﾟ)☞ ](http://upli.st/l/list-of-all-ascii-emoticons)
+- [1 Line Art  ¯\\_(ツ)_/¯ ](https://1lineart.kulaone.com/#/)
 - [Unicode catalogue 🤗](https://unicode.org/emoji/charts/full-emoji-list.html)
