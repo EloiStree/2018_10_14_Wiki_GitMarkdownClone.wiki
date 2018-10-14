@@ -35,6 +35,6 @@ The question is more why not  use it ?
 
 ## Why Markdown
 
-During a hackathon on new technology I met a computer scientist that loves innovation but hates how it destroys information throw time. Giving an appealing website to your reader is important. But if it the content is too linked to the visual, it don't allow it to survive to 5-10-20-60-200 years of technologies advancement.
+During a hackathon on new technology I met a computer scientist that loves innovation but hates how it destroys information throw time. Giving an appealing website to your reader is important... But if the content is too linked to the visual, it don't allow it to survive to 5-10-20-60-200 years of technologies advancement.
 
 That the reason why my notes and researches are not write using blog, website and official wiki. 
