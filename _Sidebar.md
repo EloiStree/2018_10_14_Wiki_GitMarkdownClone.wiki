@@ -1,7 +1,10 @@
 ## Git
 - [Manuel](https://git-scm.com/doc)
-- [Basic Tutorial]()
+- [Creator words](https://www.youtube.com/watch?v=o8NPllzkFhE&feature=youtu.be&t=433)
+- [First step](http://rogerdudler.github.io/git-guide/)
   - [Introduction](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
+  - [In 20 minutes (CMD)](https://youtu.be/Y9XZQO1n_7c)
+  - [In 40 minutes (Visual)](https://youtu.be/UD7PV8auGLg)
 - [Markdown info](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ## Source tree
