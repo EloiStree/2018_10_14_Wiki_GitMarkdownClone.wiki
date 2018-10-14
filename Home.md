@@ -5,8 +5,8 @@ But it is not only created for code!
 
 
 [![](https://camo.githubusercontent.com/fda18bb2a0e706de67b3cff3b0d2ab502bfaece7/687474703a2f2f696d672e796f75747562652e636f6d2f76692f6f384e506c6c7a6b4668452f6d617872657364656661756c742e6a7067)](https://youtu.be/o8NPllzkFhE?t=433)
-It is design to work in team throw different places without boring social interaction !
-Don't trust me: https://youtu.be/o8NPllzkFhE?t=433    
+It is design to work in team throw different places without boring social interaction !      
+Don't trust me !? Let's hear the creator,  Linus Torvalds: https://youtu.be/o8NPllzkFhE?t=433    
 
 Is this wiki for you ?
 - [ ] Do you want to share research for the good of the community?
